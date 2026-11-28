@@ -35,4 +35,15 @@ https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/
 https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?
 #EXTINF:0 tvg-logo="https://assets.goal.com/images/v3/blt11f0ca9698828744/beINSPORTS-XTRA_ESPANOL-LOGO.jpg?auto=webp&format=pjpg&width=3840&quality=60" group-title="Sports", Bein Sports Xtra
 https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8
-https://bein-xtra-bein.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="beIN SPORTS US FHD" tvg-logo="https://prod-media.beinsports.com/image/f51ff5e82c61a9c21b95a001fdc6c241.128.png?ver=03-06-2025" group-title="Football |,beIN SPORTS XTRA
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=6fb0ddc7e384e78dea1868457c21fc7d:88f26e97ed7f41070644f8519fd4d2ae
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/widvcbyhyu/out/v1/f2b6e6971f8842418e19cba76875c208/cenc.mpd
+#EXTINF:-1 tvg-id="beIN SPORTS US FHD" tvg-logo="https://prod-media.beinsports.com/image/f51ff5e82c61a9c21b95a001fdc6c241.128.png?ver=03-06-2025" group-title="Football |,beIN SPORTS XTRA
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=4b17f5cd91d6b9dde66cf11dac2c7805:ffc6dd5e62c688c5f8e131649df94a2d
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ppucta932p/out/v1/e91cb5403bad44fe8826aaea007c652e/cenc.mpd
+#EXTINF:-1 tvg-id="beIN SPORTS US FHD" tvg-logo="https://prod-media.beinsports.com/image/f51ff5e82c61a9c21b95a001fdc6c241.128.png?ver=03-06-2025" group-title="Football |,beIN SPORTS XTRA
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=4fce30c060b7b0464ab765e24fee5ecc:65d612238736eec3794c7e75a6fd362c
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd
