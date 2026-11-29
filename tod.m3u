@@ -1,32 +1,42 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://a.top4top.io/p_3878v2wr11.png" group-title="TOD-TV ", TOD-TV 1 
-https://ylp.akhbarnewscdn.store/cdn/live2/master.m3u8
-https://ylp.akhbarnewscdn.store/cdn/master.m3u8
-#EXTINF:-1 tvg-logo="https://a.top4top.io/p_3878v2wr11.png" group-title="TOD-TV ", TOD-TV 2 
-http://sawa2025.vip/live/lord44000/774141pp/263442.m3u8
-#EXTINF:-1 tvg-logo="https://a.top4top.io/p_3878v2wr11.png" group-title="TOD-TV ", TOD-TV 3
-http://sawa2025.vip/live/lord44000/774141pp/263446.m3u8
-#EXTINF:-1 tvg-logo="https://a.top4top.io/p_3878v2wr11.png" group-title="TOD-TV ", TOD-TV 4 
-http://sawa2025.vip/live/lord44000/774141pp/263449.m3u8
-#EXTINF:-1 tvg-logo="https://a.top4top.io/p_3878v2wr11.png" group-title="TOD-TV ",TOD-TV 5 
-http://sawa2025.vip/live/lord44000/774141pp/263452.m3u8
-#EXTINF:-1 tvg-logo="https://a.top4top.io/p_3878v2wr11.png" group-title="TOD-TV ", TOD-TV 6 
-http://sawa2025.vip/live/lord44000/774141pp/263455.m3u8
-#EXTINF:-1 tvg-logo="https://a.top4top.io/p_3878v2wr11.png" group-title="TOD-TV ", TOD-TV 7 
-http://sawa2025.vip/live/lord44000/774141pp/263458.m3u8
-#EXTINF:-1 tvg-logo="https://a.top4top.io/p_3878v2wr11.png" group-title="TOD-TV ", TOD-TV 8 
-http://sawa2025.vip/live/lord44000/774141pp/263460.m3u8
-#EXTINF:-1 tvg-logo="https://a.top4top.io/p_3878v2wr11.png" group-title="TOD-TV ", TOD-TV 9 
-http://sawa2025.vip/live/lord44000/774141pp/263462.m3u8
-#EXTINF:-1 tvg-logo="https://a.top4top.io/p_3878v2wr11.png" group-title="TOD-TV ", TOD-TV  XTRA 1 
-http://pzrufzfq.wppnn.com/live/ADILOS/5SFAXCNB/953596.ts
-#EXTINF:-1 tvg-logo="https://a.top4top.io/p_3878v2wr11.png" group-title="TOD-TV ", TOD-TV XTRA 2 
-http://pzrufzfq.wppnn.com/live/ADILOS/5SFAXCNB/953595.ts
-#EXTINF:-1 tvg-logo="https://a.top4top.io/p_3878v2wr11.png" group-title="TOD-TV ", TOD-TV XTRA 3 
-http://pzrufzfq.wppnn.com/live/ADILOS/5SFAXCNB/953594.ts
-#EXTINF:-1 tvg-logo="https://a.top4top.io/p_3878v2wr11.png" group-title="TOD-TV ", TOD-TV XTRA 4 
-http://pzrufzfq.wppnn.com/live/ADILOS/5SFAXCNB/1057674.ts
-#EXTINF:-1 tvg-logo="https://a.top4top.io/p_3878v2wr11.png" group-title="TOD-TV ",TOD-TV XTRA 5 
-http://pzrufzfq.wppnn.com/live/ADILOS/5SFAXCNB/1057673.ts
-#EXTINF:-1 tvg-logo="https://a.top4top.io/p_3878v2wr11.png" group-title="TOD-TV ", TOD-TV XTRA 6 
-http://pzrufzfq.wppnn.com/live/ADILOS/5SFAXCNB/1057672.ts
+#EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="TOD-TV ", TOD-TV 4K
+http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_4k_hdr/index.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV 1 
+http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8
+http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_1_hd/index.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV 2 
+http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8
+http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_2_hd/index.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV 3
+http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8
+http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_3_hd/index.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV 4 
+http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8
+http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_4_hd/index.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ",TOD-TV 5 
+http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8
+http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_5_hd/index.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV 6 
+http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8
+http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_6_hd/index.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV 7 
+http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8
+http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_7_hd/index.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV 8 
+http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8
+http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_8_hd/index.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV 9 
+http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_9_fhd/index.m3u8
+http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_9_hd/index.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV  XTRA 1 
+http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV XTRA 2 
+http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV XTRA 3 
+http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_xtra_3_hd/index.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV XTRA 4 
+http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_xtra_4_hd/index.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ",TOD-TV XTRA 5 
+http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_xtra_5_hd/index.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV XTRA 6 
+http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_sport_xtra_6_hd/index.m3u8
