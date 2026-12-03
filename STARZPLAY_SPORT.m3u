@@ -31,6 +31,8 @@ https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/STC4_HEVC/wv-pr/manifest.mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=2810c600349a0cd3a920c7d99bbe00b1:3911049bf0e342e70e0fba2cba6aa628
 https://fastlyrwb-live.cdn.intigral-ott.net/bpk-tv/AD1_HEVC/wv-pr/manifest.mpd 
+#EXTINF:-1 tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/AD1_264_Color.png" group-title="STC TV SPORT ©",STCtv AD SPORTS 1
+https://raid35.github.io/Arab/sport.html?id=ADS1
 #EXTINF:-1 tvg-logo="https://mpx-assets.intigral-ott.net/popcorn/images/channels/v3/logos/default/AD2_264_Color.png" group-title="STC TV SPORT ©",STCtv AD SPORTS 2
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=7295fc09a7633fd460808f1ed854a8b6:5b4c9115617286036232fbb0d583a651
