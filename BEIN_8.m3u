@@ -1,19 +1,19 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://toppng.com/uploads/preview/free-bein-sports-white-logo-11744222233rwbgl2erfr.webp" group-title="BEIN SPORT |8K|",|8K| | BEIN SPORT 1 
-http://edge02.cdn.omxx.net:80/live/tr/tr/unit/beIN_Sports_1/index.m3u8
-#EXTINF:-1 tvg-logo="https://toppng.com/uploads/preview/free-bein-sports-white-logo-11744222233rwbgl2erfr.webp" group-title="BEIN SPORT |8K|",|8K| | BEIN SPORT 2 
-http://edge02.cdn.omxx.net:80/live/tr/tr/unit/beIN_Sports_2/index.m3u8
-#EXTINF:-1 tvg-logo="https://toppng.com/uploads/preview/free-bein-sports-white-logo-11744222233rwbgl2erfr.webp" group-title="BEIN SPORT |8K|",|8K| | BEIN SPORT 3 
-http://edge02.cdn.omxx.net:80/live/tr/tr/unit/beIN_Sports_3/index.m3u8
-#EXTINF:-1 tvg-logo="https://toppng.com/uploads/preview/free-bein-sports-white-logo-11744222233rwbgl2erfr.webp" group-title="BEIN SPORT |8K|",|8K| | BEIN SPORT 4 
-http://edge02.cdn.omxx.net:80/live/tr/tr/unit/beIN_Sports_4/index.m3u8
-#EXTINF:-1 tvg-logo="https://toppng.com/uploads/preview/free-bein-sports-white-logo-11744222233rwbgl2erfr.webp" group-title="BEIN SPORT |8K|",|8K| | BEIN SPORT 5 
-http://edge02.cdn.omxx.net:80/live/tr/tr/unit/beIN_Sports_5/index.m3u8
-#EXTINF:-1 tvg-logo="https://toppng.com/uploads/preview/free-bein-sports-white-logo-11744222233rwbgl2erfr.webp" group-title="BEIN SPORT |8K|",|8K| | BEIN SPORT 6 
-http://edge02.cdn.omxx.net:80/live/tr/tr/unit/beIN_Sports_6/index.m3u8
-#EXTINF:-1 tvg-logo="https://toppng.com/uploads/preview/free-bein-sports-white-logo-11744222233rwbgl2erfr.webp" group-title="BEIN SPORT |8K|",|8K| | BEIN SPORT 7 
-http://edge02.cdn.omxx.net:80/live/tr/tr/unit/beIN_Sports_8/index.m3u8
-#EXTINF:-1 tvg-logo="https://toppng.com/uploads/preview/free-bein-sports-white-logo-11744222233rwbgl2erfr.webp" group-title="BEIN SPORT |8K|",|8K| | BEIN SPORT 8 
-http://edge02.cdn.omxx.net:80/live/tr/tr/unit/beIN_Sports_9/index.m3u8
-#EXTINF:-1 tvg-logo="https://toppng.com/uploads/preview/free-bein-sports-white-logo-11744222233rwbgl2erfr.webp" group-title="BEIN SPORT |8K|",|8K| | BEIN SPORT 9 
-http://edge02.cdn.omxx.net:80/live/tr/tr/unit/beIN_Sports_10/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/BZ8wkLzh/bein.png" group-title=", BEIN 1 
+http://restreamott.xyz/live/restreamtreetv/Arenatomas11/2642.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/BZ8wkLzh/bein.png" group-title=", BEIN 2 
+http://restreamott.xyz/live/restreamtreetv/Arenatomas11/2643.ts
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/BZ8wkLzh/bein.png" group-title=", BEIN 3 
+http://restreamott.xyz/live/restreamtreetv/Arenatomas11/2644.ts
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/BZ8wkLzh/bein.png" group-title=", BEIN 4 
+http://restreamott.xyz/live/restreamtreetv/Arenatomas11/2648.ts
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/BZ8wkLzh/bein.png" group-title=", BEIN 5 
+http://restreamott.xyz/live/restreamtreetv/Arenatomas11/2649.ts
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/BZ8wkLzh/bein.png" group-title=", BEIN 6 
+http://restreamott.xyz/live/restreamtreetv/Arenatomas11/2650.ts
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/BZ8wkLzh/bein.png" group-title=", BEIN 7 
+http://restreamott.xyz/live/restreamtreetv/Arenatomas11/2651.ts
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/BZ8wkLzh/bein.png" group-title=", BEIN 8 
+http://restreamott.xyz/live/restreamtreetv/Arenatomas11/149431.ts
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/BZ8wkLzh/bein.png" group-title=", BEIN 9 
+http://restreamott.xyz/live/restreamtreetv/Arenatomas11/149432.ts
