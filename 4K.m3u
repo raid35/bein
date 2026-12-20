@@ -1,6 +1,6 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/IRIB_FARATAR_UHD.png/1200px-IRIB_FARATAR_UHD.png" group-title="4k",irib,4k
-https://live-aburayhan1103.telewebion.net/ek/faratar/live/2160p/index.m3u8
+#EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="TOD-TV ", Bein Sports 4K
+http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_4k_hdr/index.m3u8
 #EXTINF:-1 tvg-logo="xxxx" group-title="4k",Love_Nature_4K
 https://pb-ehs1glsha1juy.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ehs1glsha1juy/f2141f37-1f48-475b-ba54-b9efb62346db/0.m3u8
 #EXTINF:-1 group-title="4k",Stingray Festival 4K
@@ -23,37 +23,5 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/enc/xperu6ixu9/out/v1/31d3
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=f6564ec2aee819046328a0e153be574d:ff46a8a1031eb27ef22576a077c98ab7
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/enc/ajfoeddkbz/out/v1/b78800b9b2304879b15843f455836829/cenc.mpd
-#EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="TOD-TV ", Bein Sports 4K
-http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_4k_hdr/index.m3u8
-#EXTINF:-1 tvg-id="TF1.fr" tvg-name="TF1 HD" tvg-logo="https://thumb.canalplus.pro/http/unsafe/121x91/filters:quality(80)/img-hapi.canalplus.pro:80/ServiceImage/ImageID/66746746" ggroup-title="TNT FR",FR | TF1 4K UHD HDR
-http://41.205.93.154/LA-UNE/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="CANALplus.fr" tvg-name="CANAL+ 4K UHD" tvg-logo="https://thumb.canalplus.pro/http/unsafe/160x120/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/channel/40052/canal-ouah/CHN43FN/CHN43FN_301_29082023" group-title="myCANAL CINEMA FR",FR | CANAL+ 4K UHD HDR
-http://edge01.cdn.omxx.net:80/live/fr/fr/unit/canal_4k_ultra/index.m3u8
-#EXTINF:-1 tvg-id="CanalPlusBoxOffice.fr" tvg-name="|FR| CANAL+ BOX OFFICE FHD+ (Resolution Exclusive)" tvg-logo="https://i.imgur.com/VgFbZDF.png" group-title="myCANAL CINEMA FR",FR | CANAL+ BOX OFFICE 4K UHD HDR
-http://9.95856.org:2052/live/cjfwWjebeuTr/mNSdwXyZT9xu/261536.m3u8
-#EXTINF:-1 tvg-id="canalplusfoot.fr" tvg-name="CANAL+ FOOT FHD" tvg-logo="https://thumb.canalplus.pro/http/unsafe/160x120/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/channel/40208/canal-ouah/CHN43FN/CHN43FN_19_29082023" group-title="SPORT FR",CANAL+ FOOT 4K UHD HDR
-http://exchange.cdnrdn.com:9090/TR/tivibusporhd-tr/tracks-v1a1/mono.m3u8?token=filbox_oztnvqmfK83KS
-#EXTINF:-1 tvg-logo="https://ligue1.com/images/Logo_Ligue1.webp" group-title="Ligue Plus FR",Ligue 1+ 1 4K UHD
-http://41.205.93.154/LA-UNE/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Sky Sport [4K]" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/gx31dn1621012630.png" group-title="|4K|", Sky Sport UHD HDR
-http://wawawiwa.otts.pro/live/weq3GAydZMnV6LE/8ytpKD9ZYXfcUYY/1165184.ts
-#EXTINF:-1 tvg-id="" tvg-name="Sky Sport [4K]" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/gx31dn1621012630.png" group-title="|4K|", Sky Sport UHD HDR
-http://core.itsall.pro/live/megapeer/PQubhxj8KGGKSLPAKS/282847.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="Sky Sport [4K]" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/gx31dn1621012630.png" group-title="|4K|", Sky Sport UHD 1 HDR
-http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/272181.ts
-#EXTINF:-1 tvg-id="" tvg-name="Sky Sport [4K]" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/gx31dn1621012630.png" group-title="|4K|", Sky Sport UHD 2 HDR
-http://wawawiwa.otts.pro/live/weq3GAydZMnV6LE/8ytpKD9ZYXfcUYY/1165170.ts
-#EXTINF:-1 tvg-id="" tvg-name="Astro Sports [4K]" tvg-logo="https://resizer-acm.eco.astro.com.my/tr:w-96,q:85/https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/308_144.png" group-title="|4K|", Astro Sports UHD HDR
-http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/272182.ts
-#EXTINF:-1 tvg-id="" tvg-name="Eleven Sports [4K]" tvg-logo="https://v.wpimg.pl/OC84NTcuYCJZVjhnTA5tNxoObDcTHRAzTEJjJxcUKCYaGGwhQU9tbFRbKTtMFz0qX1w6e1JHd2wAAXl6ExsoYUU" group-title="|4K|", Eleven Sports 1 4K
-http://pro.netmos.ovh:7355/live/31534790410213067/U09ZEDdu@6X!PeD/272172.ts
-#EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9bXIjD19rfqVSULfuRfOwam-GTJQkycoSwvj-2WloHQ&s=10" ,Viaplay ultra 
-http://ottcdn.site/live/MAG848LXPJ/MAGLXT526V/1281078.ts
-#EXTINF:-1 tvg-id="CANALplus.fr" tvg-name="M+" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/58/Diema_Sport_2_logo.jpg?utm_source=fr.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled" group-title="movistarplus|Bl|",BL | DIMA SPORT UHD 2
-https://cdn.bulgariatv.workers.dev/diemasport.m3u8
-#EXTINF:-1 tvg-id="CANALplus.fr" tvg-name="M+" tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/CHAPIO.png" group-title="movistarplus|ES|",ES | M+ Liga de Campeones
-http://85.117.61.84/setanta2/index.m3u8
-#EXTINF:-1 tvg-id="CANALplus.fr" tvg-name="M+" tvg-logo="https://www.movistarplus.es/recorte/m-DPBLAN/guiamovil/CHAPIO.png" group-title="movistarplus|ES|",ES | M+ Liga de Campeones 2
-http://wawawiwa.otts.pro/live/weq3GAydZMnV6LE/8ytpKD9ZYXfcUYY/419456.ts
-#EXTINF:-1 tvg-id="ESPN 4K HDR" tvg-name="M+" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/wc8dnt1660760493.png" group-title="movistarplus|NL|",NL | ESPN 4K HDR
-http://apontv.pm/live/555031616179163/1593574628/134178.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/IRIB_FARATAR_UHD.png/1200px-IRIB_FARATAR_UHD.png" group-title="4k",irib,4k
+https://live-aburayhan1103.telewebion.net/ek/faratar/live/2160p/index.m3u8
