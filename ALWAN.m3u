@@ -35,3 +35,5 @@ http://huvcefen.yufengsmart.com/live/6CULEWZL/KT3CY1KQ/1276563.m3u8
 http://huvcefen.yufengsmart.com/live/6CULEWZL/KT3CY1KQ/1276562.m3u8
 #EXTINF:-1 tvg-name="Alwan Turkey" tvg-logo="http://tv.asc.vg/alwan.turkey.sport.png" group-title="Alwan ⚽ Aflam",Alwan Turkey
 http://huvcefen.yufengsmart.com/live/6CULEWZL/KT3CY1KQ/1276561.m3u8
+#EXTINF:-1 tvg-id="canalplusfoot.fr" tvg-name="CANAL+ FOOT FHD" tvg-logo="https://thumb.canalplus.pro/http/unsafe/160x120/filters:quality(80)/canalplus-cdn.canal-plus.io/p1/channel/40208/canal-ouah/CHN43FN/CHN43FN_19_29082023" group-title="SPORT FR",CANAL+ FOOT 4K UHD HDR
+http://exchange.cdnrdn.com:9090/TR/tivibusporhd-tr/tracks-v1a1/mono.m3u8?token=filbox_oztnvqmfK83KS
