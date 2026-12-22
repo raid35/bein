@@ -1,6 +1,8 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="TOD-TV ", Bein Sports 4K
 http://edge01.cdn.omxx.net:80/live/ar/qa/bein/bein_4k_hdr/index.m3u8
+#EXTINF:-1 tvg-logo="https://tse4.mm.bing.net/th/id/OIP.wcxXbWc88caZqTv9u73EuQHaC7?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" group-title="TOD-TV ", Eurosport 4K
+https://list.iptvcat.net/my_list/s/fdf29b7f5a43e9427bb9f709e509fc59.m3u8
 #EXTINF:-1 tvg-logo="xxxx" group-title="4k",Love_Nature_4K
 https://pb-ehs1glsha1juy.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ehs1glsha1juy/f2141f37-1f48-475b-ba54-b9efb62346db/0.m3u8
 #EXTINF:-1 group-title="4k",Stingray Festival 4K
@@ -25,3 +27,9 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/enc/xperu6ixu9/out/v1/31d3
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/enc/ajfoeddkbz/out/v1/b78800b9b2304879b15843f455836829/cenc.mpd
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/IRIB_FARATAR_UHD.png/1200px-IRIB_FARATAR_UHD.png" group-title="4k",irib,4k
 https://live-aburayhan1103.telewebion.net/ek/faratar/live/2160p/index.m3u8
+DF1
+https://list.iptvcat.net/my_list/s/afb14b2cbcb2607b6904cb6a5ba00a8e.m3u8
+Cinemax
+https://list.iptvcat.net/my_list/s/1550373227e2f601edde6cae0e65d6e7.m3u8
+Cinemax 2
+https://list.iptvcat.net/my_list/s/468aaf894c777f865fe6f8a2ca245897.m3u8
