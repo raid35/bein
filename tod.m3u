@@ -1,45 +1,45 @@
 #EXTM3U
 #EXTINF:-1 tvg-logo="https://epg.iptvx.one/picons/bein-sports-4k.png" group-title="TOD-TV ", TOD-TV 4K
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_4k_hdr/index.m3u8
+enc://v1.CQ-euYBkXhf-uZetzaJFCg._nvkLRZfDdchxthZ.RQkSClx8eQFLBvkUQ1XC2rEY3ow3GofFxkcym04sgdcxTnCs5F0JoZNigNqVWBX6oR7ywiIGOSao3P8VJPQ6Ntu_kTa6X7Jn76Ntb3DlaN1w
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV 1 
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_fhd/index.m3u8
-http://edge02.cdn.omxx.net/live/ku/ku/unit/falcone_1/index.m3u8
-http://edge02.cdn.omxx.net/live/ku/ku/unit/sima_sport/index.m3u8
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_1_hd/index.m3u8
+enc://v1.XLuzZWrb521tyUMaUXOE2w.CD-CXVTY3WqUF0Wu.gObOsrHrxqULU_kSQt6vrFhSuI9bZR-VxXtcwawlqSZ4F4AtPJd4yJ1LjI8McguTzbFxM_Egj60BRUPPXmTVLZGWWF1KhZQakm-5sqQJRCmYazY06mw
+enc://v1.noaQ25Rsea8yC8NoDTt6PQ.unbIoLLx9cJhgI-r._LmmryWxGdYmrd3DwasrORrGTcEvXoRd0wZTktJYbcuYbUuUw0gYdOtQhx5FX-SckmbBoK6wBn7ZKFIudyqT5MeJpDsFcxgSPPd10josvQ
+enc://v1.MkmwRHn0CKOZtqCys8bgaQ.xDZlaXIyCgvQS_1R.4b-m841r8FYuRuVMym105T2yZBfW4wjsU7L8zDzXwccr9s_3OHkNaK94Q_E7NVL0TVfnjiRKRlkz9ebnBHNtlntITLgoGg5ZSLFb3Sl128s
+enc://v1.i0iAd9XUiJ6TXCDjIXropQ.xkdyP_PkXfJK7mqL.uFHP-Fz0cfJ1jTBAfz1leaZyvXrXHG3ZRqnKqquHRS7zkoyi1wZADalGhTxCoGf1hQHBDB93MGBWB0lEcv4x3F_tYmT4Lht2_wq4RfqHMSuj6PDlCw
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV 2 
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_fhd/index.m3u8
-http://edge02.cdn.omxx.net/live/ku/ku/unit/falcone_2/index.m3u8
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_2_hd/index.m3u8
+enc://v1.dC6VrEmR7yAOZ0ZD2upQyg.xPDnq69s4cAREzQR.PAX-W4TgvgsRgo8OmBvFy0EgE4eeSXDdj17JJvCl_7EvNRafxzRh8JDsZGUCaQVvaRqLV3yM2svA_wUAlB_SH4OP9Cwxx42v2HRiX-qZe5CJzElT_ko
+enc://v1.l4NWsg1_BMge6JqlvPvdDQ.Nv1aK9bHWrFFwroB.3-pNyuSTUv9nDuu9nLVZr7peNQT05BFA81_tCB3LzoYz_pWAiMMfXI0LstHp4B41P4lCgP-ZbLiMGKjK9AMqF_xE4TGNCdubfosycv7ttw
+enc://v1.yuFsNPDedQu9322YFlZoUQ.IBD3TU4DiBJQj2cV.3w5Uvvef9GtC1XsZ_r5Xl7uiU-MocBPSpPvpUIfWc04fonJjJEmHSbQNkFYPcIp87Kq2u47vc8Y4-UX8FvUZQoFglhSXMZg0kh8r5Rx5iJWAtODTQg
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV 3
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_fhd/index.m3u8
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_3_hd/index.m3u8
+enc://v1.6cNFqO3ZJiDXIjQ4s3MlYA.U1VagmShj-WC31pQ.DZuQplmjrX5xW2rEBJeZ3fOOzmJ9Vf6NYBvTQgSs9T3nJs6OKcnYjQREcef6xyNy29JSI5m98i1GdneJmsoskga-rD_eRhhEpibudFcgjJ48fu1II_s
+enc://v1.BfzCH6SZdZRcLh0ZLGlGfg.D5V6vL47ugCFoTly.Trc539PmDVHGcqbiO_C9gsfhTb7jsO7WzCCeHOAFZceJWkuxdO8c_tRueelpZSDcAkIc6Fr0PDfAHkWSV9rRqqaurc3a_MjcUrPLHq1IKLg6nd0T-w
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV 4 
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_fhd/index.m3u8
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_4_hd/index.m3u8
+enc://v1.3DyZS_PMUdh5reu6FWppNQ._zj3lA6HKmOw33QT.u7_mnVou5H8_5-L0zUF20GucTw1gn4gInUnq8vjpmP4RiTzc-Vt5or30TanB5XOExHoslfSUitIEDMu7-xb3vx1feltnv0X7E7wHNRT-o6LvRcACt1U
+enc://v1.1_dOjNBQqItcOW2vCnD9DQ.1llIxKyBZHs_Nuls.zI_cKl0L2fWCA26bKENNRvR56Dkia7gk285ETwcuXjkQ3-PFVitGkmZjBtYkld0RGnICRb6pJJl70oLDLMHKCCFo93cKa69HCmVKuM7ifPZXG7MKDw
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ",TOD-TV 5 
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_fhd/index.m3u8
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_5_hd/index.m3u8
+enc://v1.r6G3NGrw_6TE5Nt2lg-wwA.sMfHP1I1zo1Ur5P7.Nz1_RV9EqT8sUAwI9ZU7LMu37CpNV1dMP05aBmSvAStYbrwCkSThYrP1KZkRe0wpolyrR-B5yMXcJOcUnlXz1ZScXV4OCvaqPP46UgH69jfitLMMeI8
+enc://v1.tYItzMM-8357pcpw0eA3Ow.ZVCTasSzmaB_99rj.GSnZumVT8wrH47rznpddsz5aDDFUkhR6y7Wfcu3jB34pHyws1b2MF-uyBk8kq8lUmel6k2pYd5BT8J-a0q-Agmjq6V9S4T8j5WoKtpsYJpeQAvEXGQ
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV 6 
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_fhd/index.m3u8
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_6_hd/index.m3u8
+enc://v1.of2dMqPb6-iByyApkUL6rg.84-QqV49To6t_YFY.nMgvYh_780lm9mApEA2yfwYS-_Q2_33QGRhsDj6DmxEKSPwtfyyeS6vwMm73gh9vZoB8uKpbK8zQxBCuvpi78YElrJF3s70smdy2vtwB_OwA-XSCxLo
+enc://v1.Bnj1OSJWPEdqj41KCowSdA.e7NGmEov7jWdKgAC.-cYGFSlCMK37XR_vDuAlPiUTiOJRHHoNDmhvMERoBxGBB7hAW_8PsP4xu4_Al-OpT_Hr5E4Qh0Y4mm4EVDjCAnPY5T0bRW1mwmV4ZU7B74zoBveWeg
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV 7 
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_fhd/index.m3u8
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_7_hd/index.m3u8
+enc://v1.6gjddiBfZBDVUCqrs0wH8g.NiH9tFVl20n6IdqE.rr_nk0vscMHES2yVzkp-_3htxOI5BLEeiP1RaG-Pm_2AvS8kgJRxJwvRRTToG510SFLRBZiZ1cN2aoBlNouBEV0HeU8jcqr34gZ8do7UvRZhJJ9RcdY
+enc://v1.5Cua_bZhf6tclMLxOLGO5w.ydZaA9DVua8dpz9E.bQVh_iYVn0b2UmdjiDgcOiJKuAVPY1KVmx-RV_6vY2nsTLzeT6_K-bg3zCKozmGIEKnAUjFm3XumHErSELnZNG3cwhBG1zJLEE22mJ-_UjVKQTe0gg
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV 8 
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_fhd/index.m3u8
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_8_hd/index.m3u8
+enc://v1.qgvtJtrB24T-ynTImTO4Hg.JlmEPuT-GDCiJsKO.QdrCLKC7PJuXBXZHtqcYcnnf-MvPuEe3fEZBFe6hqSa-9-IZZr1Snhe_swUYjROMh_f2dCkya2ssmU0cpUEVIr5ilYNuIbZZzxnUsvqd3_NCX2iqHPI
+enc://v1.P1He62rsvIJLNhf272PCSQ.toTDXpyrX1Vec7N1.fXKJiKDFBGGZfckGSTXIh7OhlCDYIijOc6930VOwCtn0IFare0UmkRk796YcKdfcgHv2IsRk9HiCWjA1bBXEBILY1L0jTykwJpIg01uzgocCviF7hw
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV 9 
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_fhd/index.m3u8
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_9_hd/index.m3u8
+enc://v1.5uhIyK1EgDcCspw5Bo1wvQ.s2tzUlqA4FGj1kyB.A3UCs4J3JQRPrUmcWpKq7dx8_4DZggNs_c2_J7HdARkrqQgj_6k5ocTX0LfLpCFPBHjGBsBjVHqPXvpdMh9F8LVp6pazY3rpqU0xFD8RBMQZGFGeMnI
+enc://v1.3kM2GwctUU6Q9di7dv9tzg.07zFTnjH19aCWqA2.bLzamffnQc1e9UYBrAuUJ6C2p1cKzAimzTWVpT1LBSBgwxHc23Vwq1gGGRzkJXF1LrYSgQmsVeGhgzn4izHeWifhv3aVSpYyjbJJRPwv2TvfnGjwKg
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV  XTRA 1 
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_1_hd/index.m3u8
+enc://v1.atDDwxU5om2YEUcVaJupfA.m5agsLlfY8igL3dB.67LkwmMcJJv95DY7EKO49DAIuxVs7JYC4astYIewVatCcvzJipby_HwiK2PJlpKsI5GEPLBp3PjMjxCowgjs9n6e4wspicgLobDqsIA5SPeJPEl_su5IjrEG
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV XTRA 2 
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_2_hd/index.m3u8
+enc://v1.cj5bgVlmc7pv8AJqvoqERA.JpDad0qXmob8a7pN.XQZgT6jAbqBcUCQlPrF6xa6Z5aq-nF5aPevMgdtAaqX-ykE_FXDmMbe29l8C9K318lkfDh0kHAadfm5PziRhoEPX3ospKvSye3413Nlax-p2jV91swTHwISL
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV XTRA 3 
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_3_hd/index.m3u8
+enc://v1.dWNkfo6XPaxdVoVFL7wjDg.BLXCnpzVEXR4Wdmx.K9M2CC7MF1pypVPZBcbER0ZzQyWUhAr_jsbsfW7n_UfwkXfGmvXwCINx8MkPZS5jnZIwwz9O67KOeQPSk1x_IdJycC6IoK6g96KcwZIX72wYWb-15lzigD-B
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV XTRA 4 
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_4_hd/index.m3u8
+enc://v1.JPzMhFbHl-0a5jg8ByQoiw.6Pfz9lrG2E9K4Akv.VtfbdWgwzh29aVhO2ftWtR2gTVZ10IyBQEZSf2SZ3ZbvKBOW3zLNVfHtH3kKDCdQUZO8jWuTgyTi1E4FMS2lJVqZP9f9nWEkwgG4RL7AjvKKnQ9biDms3dd6
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ",TOD-TV XTRA 5 
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_5_hd/index.m3u8
+enc://v1.dARDOvQXpRqDjJZgQYOpqA.oGgcadhK9VGRJCTt._yGDYz0nRJPoJDKs1Met20nS8GNcBBlfhP-pe9czdCZaJViLXysEedyhLr1UomDSUQcuEsJX5Me_i-qtv1rKoEkHpPU6CVmUhuKAmy4Oe52aLaU-l7K3LE1P
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/media/HLRU-39aQAAGzXd.jpg" group-title="TOD-TV ", TOD-TV XTRA 6 
-http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_sport_xtra_6_hd/index.m3u8
+enc://v1.4ev5behFwLEliBrK_rLGtw.rkOLbEAw3bwP8tnU.jmGon7uG7sShpzFlnCqk_BPfqzi5esYAMN9CZygKSnlF0G2LKh7r3FmaCkNp0XIIHxBzK0ZS8UXZhrjSCDbyAQ_2IV-7qmiJz3qiQjQdTTZUMDKsUWQK_Dcb
